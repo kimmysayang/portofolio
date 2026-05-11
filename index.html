@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memeiimutlucu - Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              latarUtama: "#D9D7A9",
+              hijauTeks: "#7A9970",
+              coklatTua: "#4A4A36",
+              putihMuda: "#F8F6E3",
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style type="text/tailwindcss">
+      @layer utilities {
+        .rotate-y-180 {
+          transform: rotateY(180deg);
+        }
+        .garisPemisah {
+          height: 2px;
+          width: 160px;
+          background-color: #7a9970;
+          margin: 0 auto;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-latarUtama min-h-screen font-sans">
+    <nav
+      class="bg-latarUtama py-4 px-6 border-b border-coklatTua/30 sticky top-0 z-50"
+    >
+      <div class="container mx-auto flex justify-between items-center">
+        <a href="#" class="text-white font-medium text-lg">Memeiimutlucu</a>
+        <ul class="flex gap-8">
+          <li>
+            <a
+              href="#home"
+              class="text-white hover:text-coklatTua transition font-medium"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#hard-skill"
+              class="text-coklatTua hover:text-hijauTeks transition font-medium"
+              >Hard skill</a
+            >
+          </li>
+          <li>
+            <a
+              href="#soft-skill"
+              class="text-coklatTua hover:text-hijauTeks transition font-medium"
+              >Soft skill</a
+            >
+          </li>
+          <li>
+            <a
+              href="#project"
+              class="text-coklatTua hover:text-hijauTeks transition font-medium"
+              >Project</a
+            >
+          </li>
+          <li>
+            <a
+              href="#blogs"
+              class="text-coklatTua hover:text-hijauTeks transition font-medium"
+              >Blogs</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home" class="py-16 px-6">
+      <div
+        class="container mx-auto flex flex-col md:flex-row items-center gap-10"
+      >
+        <div class="md:w-1/2 space-y-6">
+          <h1
+            class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-hijauTeks leading-tight"
+          >
+            Hai semuanyaa!! aku adalaa memeii siswaa maniss dii x RPL.
+          </h1>
+          <p class="text-white text-lg leading-relaxed">
+            haloo semuaa,perkenalkan nama saya meidy firdausi nuzula arifin
+            biasa dipanggil memei,saya sedang duduk dibangku kelas 10 dan saya
+            berada dijurusan Rekayasa Perangkat Lunak (RPL),saya lahir pada
+            tanggal 29 mei 2009 dikabupaten pasuruan.cita cita saya ingin
+            menjadi psikolog, dann ini adalah portofolio saya teman teman!!!
+          </p>
+          <a
+            href="#project"
+            class="inline-block bg-white text-coklatTua px-6 py-2 rounded-lg font-medium hover:bg-gray-100 transition shadow-sm"
+          >
+            see in my project
+          </a>
+        </div>
+        <div class="md:w-1/2 flex flex-col items-center">
+          <img
+            src="./gambar/orang 1.jpg"
+            alt="Foto Profil"
+            class="rounded-lg shadow-lg w-full max-w-sm object-cover"
+          />
+          <div class="mt-4 flex items-center gap-2">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/174/174855.png"
+              alt="Instagram"
+              class="w-6 h-6"
+            />
+            <span class="text-white">@mymeeeii__</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hard-skill" class="py-16 px-6 bg-latarUtama">
+      <div class="container mx-auto">
+        <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-bold text-center mb-2">
+          <span class="text-hijauTeks">Hard</span>
+          <span class="text-white"> Skill</span>
+        </h2>
+        <div class="garisPemisah mb-8"></div>
+        <p class="text-white text-center max-w-3xl mx-auto mb-12">
+          Berikut adalah hard skill yang saya pelajari sebagai siswi rekayasa
+          perangkat lunak (RPL) yg fokus pada pengembangan dalam dunia digital
+          dan pemrograman dasar
+        </p>
+
+        <div class="space-y-6 max-w-2xl mx-auto">
+          <!-- HTML -->
+          <div class="flex items-start gap-4">
+            <div
+              class="w-16 h-16 rounded-full bg-hijauTeks/30 flex items-center justify-center flex-shrink-0"
+            >
+              <img
+                src="./gambar/logo html.jpg"
+                alt="Logo HTML"
+                class="w-10 h-10 object-contain"
+              />
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-hijauTeks mb-2">HTML</h3>
+              <p class="text-white">
+                adalah bahasa standar yang digunakan untuk membuat dan menyusun
+                struktur sebuah halaman web
+              </p>
+            </div>
+          </div>
+
+          <!-- VS Code -->
+          <div class="flex items-start gap-4">
+            <div
+              class="w-16 h-16 rounded-full bg-hijauTeks/30 flex items-center justify-center flex-shrink-0"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/906/906324.png"
+                alt="Logo VS Code"
+                class="w-10 h-10 object-contain"
+              />
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-hijauTeks mb-2">VS Code</h3>
+              <p class="text-white">
+                adalah aplikasi penyunting kode (code editor) dan sangat populer
+                yang dikembangkan oleh microsoft
+              </p>
+            </div>
+          </div>
+
+          <!-- Github -->
+          <div class="flex items-start gap-4">
+            <div
+              class="w-16 h-16 rounded-full bg-hijauTeks/30 flex items-center justify-center flex-shrink-0"
+            >
+              <img
+                src="./gambar/logo git hub.jpg"
+                alt="Logo Github"
+                class="w-10 h-10 object-contain"
+              />
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-hijauTeks mb-2">Github</h3>
+              <p class="text-white">
+                adalah platform berbasis online yg digunakan untuk menyimpan
+                proyek pemrograman
+              </p>
+            </div>
+          </div>
+
+          <!-- Python -->
+          <div class="flex items-start gap-4">
+            <div
+              class="w-16 h-16 rounded-full bg-hijauTeks/30 flex items-center justify-center flex-shrink-0"
+            >
+              <img
+                src="./gambar/logo python.jpg"
+                alt="Logo Python"
+                class="w-10 h-10 object-contain"
+              />
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold text-hijauTeks mb-2">Phyton</h3>
+              <p class="text-white">
+                adalah bahasa pemrograman tingkat tinggi yg didesain agar mudah
+                dibaca dan ditulis
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="soft-skill" class="py-16 px-6 bg-latarUtama">
+      <div class="container mx-auto">
+        <h2 class="text-[clamp(1.5rem,4vw,2.5rem)] font-bold text-center mb-2">
+          <span class="text-hijauTeks">Soft</span>
+          <span class="text-white"> Skill</span>
+        </h2>
+        <div class="garisPemisah mb-12"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div class="bg-putihMuda rounded-2xl p-6 relative">
+            <img
+              src="./gambar/pemecahan masalah.png"
+              alt="Ikon Problem Solving"
+              class="absolute -top-4 -left-4 w-12 h-12"
+            />
+            <h3 class="text-center text-lg font-medium text-hijauTeks mt-4">
+              Problem Solving (Pemecahan Masalah)
+            </h3>
+          </div>
+
+          <div class="bg-putihMuda rounded-2xl p-6 relative">
+            <img
+              src="./gambar/kemampuan belajar.png"
+              alt="Ikon Kemampuan Belajar"
+              class="absolute -top-4 -right-4 w-12 h-12"
+            />
+            <h3 class="text-center text-lg font-medium text-hijauTeks mt-4">
+              Kemampuan belajar (Learnability)
+            </h3>
+          </div>
+
+          <div class="bg-putihMuda rounded-2xl p-6 relative">
+            <img
+              src="./gambar/komunikasi.png"
+              alt="Ikon Komunikasi"
+              class="absolute -top-4 -left-4 w-12 h-12"
+            />
+            <h3 class="text-center text-lg font-medium text-hijauTeks mt-4">
+              Komunikasi
+            </h3>
+          </div>
+
+          <div class="bg-putihMuda rounded-2xl p-6 relative">
+            <img
+              src="./gambar/thinking.png"
+              alt="Ikon Ketelitian"
+              class="absolute -top-4 -right-4 w-12 h-12"
+            />
+            <h3 class="text-center text-lg font-medium text-hijauTeks mt-4">
+              Ketelitian (Attention to Detail)
+            </h3>
+          </div>
+
+          <div
+            class="bg-putihMuda rounded-2xl p-6 relative md:col-span-2 mx-auto"
+          >
+            <img
+              src="./gambar/team.png"
+              alt="Ikon Kerja Sama Tim"
+              class="absolute -top-4 left-1/2 -translate-x-1/2 w-12 h-12"
+            />
+            <h3 class="text-center text-lg font-medium text-hijauTeks mt-4">
+              Kerja Sama Tim (Collaboration)
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="py-16 px-6 bg-latarUtama">
+      <div class="container mx-auto">
+        <h2
+          class="text-[clamp(1.5rem,4vw,2.5rem)] font-bold text-center mb-2 text-hijauTeks"
+        >
+          Project
+        </h2>
+        <div class="garisPemisah mb-12"></div>
+
+        <div class="relative max-w-4xl mx-auto">
+          <div class="flex justify-between items-start mb-16">
+            <div class="w-5/12">
+              <img
+                src="./gambar/halaman macha.png"
+                alt="Tampilan Web E-Commerce"
+                class="rounded-lg shadow-lg w-full h-auto object-cover"
+              />
+              <h3 class="text-2xl font-semibold text-white mt-2 text-center">
+                Web E-Commerce Store
+              </h3>
+            </div>
+            <div class="w-5/12 flex justify-center">
+              <img
+                src="./gambar/tanda panah kiri.png"
+                alt="Panah ke kanan bawah"
+                class="w-24 h-auto rotate-y-180 rotate-12"
+              />
+            </div>
+          </div>
+
+          <div class="flex justify-between items-start mb-16">
+            <div class="w-5/12 flex justify-center">
+              <img
+                src="./gambar/tanda panah kiri.png"
+                alt="Panah ke kiri bawah"
+                class="w-24 h-auto -rotate-12"
+              />
+            </div>
+            <div class="w-5/12">
+              <img
+                src="./gambar/halaman sign up.png"
+                alt="Tampilan Halaman Daftar"
+                class="rounded-lg shadow-lg w-full h-auto object-cover"
+              />
+              <h3 class="text-2xl font-semibold text-white mt-2 text-center">
+                Web Sign Up
+              </h3>
+            </div>
+          </div>
+
+          <div class="flex justify-start">
+            <div class="w-5/12">
+              <img
+                src="./gambar/Halaman log in.jpeg"
+                alt="Tampilan Halaman Masuk"
+                class="rounded-lg shadow-lg w-full h-auto object-cover"
+              />
+              <h3 class="text-2xl font-semibold text-white mt-2 text-center">
+                Web Login
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 px-6 bg-latarUtama">
+      <div class="container mx-auto max-w-4xl">
+        <div class="relative bg-coklatTua/80 rounded-3xl p-8 md:p-12">
+          <img
+            src="./gambar/pita.png"
+            alt="Pita Hiasan"
+            class="absolute -top-4 -left-4 w-16 h-auto"
+          />
+          <img
+            src="./gambar/pita.png"
+            alt="Pita Hiasan"
+            class="absolute -top-4 -right-4 w-16 h-auto rotate-y-180"
+          />
+
+          <div class="flex flex-col md:flex-row items-center gap-8">
+            <img
+              src="./gambar/orang 2.jpg"
+              alt="Foto 1"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg"
+            />
+
+            <div class="text-center flex-1">
+              <h2
+                class="text-[clamp(1.5rem,4vw,2.5rem)] font-bold text-latarUtama mb-2"
+              >
+                Terimakasieee smwanyaa!!!
+              </h2>
+              <div class="flex items-center justify-center gap-2 mt-4">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/3046/3046124.png"
+                  alt="Logo TikTok"
+                  class="w-6 h-6"
+                />
+                <span class="text-white">:@mee_memeeii</span>
+              </div>
+            </div>
+
+            <img
+              src="./gambar/wajah.jpg"
+              alt="Foto 2"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Blogs -->
+    <section id="blogs" class="py-16 px-6 bg-latarUtama">
+      <div class="container mx-auto">
+        <h2
+          class="text-[clamp(1.5rem,4vw,2.5rem)] font-bold text-center mb-2 text-hijauTeks"
+        >
+          Blogs
+        </h2>
+        <div class="garisPemisah mb-12"></div>
+        <p class="text-white text-center text-lg">
+          Konten blog segera hadir! sabar ya 😍
+        </p>
+      </div>
+    </section>
+
+    <footer class="py-6 px-6 bg-coklatTua text-center text-white/80">
+      <p>&copy; 2026 Memeiimutlucu - Portofolio. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="./javascript.js"></script>
+  </body>
+</html>
